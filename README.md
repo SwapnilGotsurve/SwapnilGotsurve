@@ -33,7 +33,7 @@
 
 ### 💻 Programming Languages
 <p>
-  <img src="https://skillicons.dev/icons?i=javascript,java,php,c" />
+  <img src="https://skillicons.dev/icons?i=javascript,java,python" />
 </p>
 
 ### 🎨 Frontend Development
@@ -53,7 +53,7 @@
 
 ### 🔧 Tools & Technologies
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,idea" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman" />
 </p>
 
 ---
@@ -65,15 +65,10 @@ A web-based platform designed to connect property owners and tenants, with prope
 
 **Tech Stack:** React.js, Node.js, Express.js, MongoDB.
 
-### 2. Quizz – Online Quiz Application
-An interactive quiz platform featuring multiple question types, categories, scoring and leaderboard functionality.
+### 2. Codegod – Online Coding Platform
+A LeetCode-inspired coding platform designed to help developers practice programming challenges, improve problem-solving skills and track their coding progress. Features include coding challenges, browser-based code execution, streak tracking, leaderboards and community features.
 
-**Tech Stack:** React.js, JavaScript, Node.js, MongoDB.
-
-### 3. Bank Locker Management System
-A web application designed to manage bank locker information and customer records.
-
-**Tech Stack:** HTML, CSS, JavaScript, PHP, MySQL.
+**Tech Stack:** MERN Stack, JavaScript, React.js, Node.js, Express.js, MongoDB.
 
 ---
 
